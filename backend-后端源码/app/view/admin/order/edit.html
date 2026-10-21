@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>修改信息</title>
+</head>
+<body>
+
+<h1>修改订单（ID：{$oid}）信息</h1>
+
+
+<div>颜色ID取值范围: 1  白色 2 黑色 3 粉 4 绿 </div>
+<div>查询门店ID，请查看文件找到对应门店编号<a href="https://jcxcx.cqzxmoto.com/public/store.xlsx" target="_blank">查看门店列表文件</a></div>
+
+<form id="myForm" action="https://jcxcx.cqzxmoto.com/admin.order/edit/oid/{$oid}" method="post" onsubmit="return validateForm()" >
+<div>
+    修改颜色：<input id="colorid" name="colorid" placeholder="请输入颜色ID" />
+</div>
+<div>
+    修改门店：<input id="storeid" name="storeid" placeholder="请输入门店ID" />
+</div>
+<div>
+    修改备注：<input id="otherinfo"  name="otherinfo" placeholder="请输入新的备注" />
+</div>
+
+    <div>
+        修改购车人姓名：<input id="nickname" name="nickname" placeholder="请输入购车人姓名" />
+    </div>
+
+    <div>
+        修改购车人电话：<input id="phone"  name="phone" placeholder="请输入购车人电话" />
+    </div>
+
+    <div>
+        修改购车人身份证号：<input id="idnumber" name="idnumber" placeholder="请输入身份证号" />
+    </div>
+
+
+    <p>
+        <input type="submit" value="提交">
+        <input type="reset" value="重置">
+    </p>
+</form>
+
+<script>
+    function validateForm() {
+        var color = document.forms["myForm"]["colorid"].value;
+        var store = document.forms["myForm"]["storeid"].value;
+        var otherinfo = document.forms["myForm"]["otherinfo"].value;
+
+        var nickname = document.forms["myForm"]["nickname"].value;
+        var idnumber = document.forms["myForm"]["idnumber"].value;
+        var phone = document.forms["myForm"]["phone"].value;
+
+
+
+
+        if (color == "" && store == "" && otherinfo == "" && nickname == "" && idnumber == "" && phone == "") {
+            alert("字段必须至少一项被填写，才允许修改！");
+            return false;
+        }
+
+        if(store !="" && store<1){
+            alert("门店ID字段必须>=1！");
+            return false;
+        }
+
+        if(color !="" &&  (color<1 || color >4 )){
+            alert("颜色ID字段必须>=1 <=4！");
+            return false;
+        }
+
+
+        if(nickname!="" && nickname.length <2){
+            alert("姓名需至少两个字!");
+            return false;
+        }
+
+        if( phone !="" && phone.length !== 11 ){
+            alert("手机号字段必须为11位！");
+            return false;
+        }
+
+        if( idnumber !="" && idnumber.length !== 18){
+            alert("身份证号字段必须为18位！");
+            return false;
+        }
+
+        return true;
+    }
+</script>
+
+
+</body>
+</html>

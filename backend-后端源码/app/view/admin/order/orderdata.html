@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>数据看板</title>
+</head>
+<body>
+    <div>订单状态：状态 1待付款 2已付款 3.已锁车 4.已完成 5订单关闭 6申请退款 7退款审核通过，订单关闭，通知微信方原路退款  8退款拒绝，订单关闭 9 微信退款到账</div>
+    <table>
+        <tr>
+            <td>状态码</td>
+            <td>统计数量</td>
+        {foreach $order as $k => $item}
+        <tr>
+            <td>{{$item['status']}}</td>
+            <td>{{$item['num']}}</td>
+        </tr>
+        {/foreach}
+    </table>
+    <br/>
+
+
+    
+
+
+
+</body>
+</html>

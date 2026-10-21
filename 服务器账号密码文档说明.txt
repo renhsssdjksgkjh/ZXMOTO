@@ -1,0 +1,42 @@
+网页api文档：
+
+https://docs.apipost.net/docs/detail/4c463a15ec95000?target_id=3ee3e31df9b003)
+
+宝塔面板账号密码
+https://211.149.149.212:8887/btwest/
+cproot
+MWWB6AhmSG
+
+
+
+测试服务器
+访问网址：zxcs.cqzxmoto.com
+登录网址：https://zxcs.cqzxmoto.com/admin/index.html
+admin 123456 总部管理员/门店登录
+
+正式服务器
+访问网址：jcxcx.cqzxmoto.com admin 
+登录网址：https://jcxcx.cqzxmoto.com/admin/index.html
+store yfcat666 总部管理员/门店登录
+
+对应测试数据库
+数据库名  用户名 密码  
+zxjccs zxjccs zxjccs666
+
+
+FTP
+正式服务器
+ip：211.149.149.212:21
+用户：zxjc
+密码：zxjccs666@XCX
+
+测试服务器
+ip：211.149.149.212:21
+用户：zxjccs
+密码：zxjccs666@XCX
+
+
+正式数据库
+数据库名  用户名 密码  
+zxjc   zxjc zqcZO2ekmBpKR2233
+

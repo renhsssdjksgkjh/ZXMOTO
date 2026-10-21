@@ -1,0 +1,190 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/products/list",
+			"style": {
+				"navigationBarTitleText": "商品列表"
+			}
+		},
+		{
+			"path": "pages/products/detail",
+			"style": {
+				"navigationBarTitleText": "商品详情"
+			}
+		},
+		{
+			"path": "pages/products/order",
+			"style": {
+				"navigationBarTitleText": "立即下单"
+			}
+		},
+		{
+			"path": "pages/products/notice",
+			"style": {
+				"navigationBarTitleText": "购车须知"
+			}
+		},
+		{
+			"path": "pages/store/index",
+			"style": {
+				"navigationBarTitleText": "门店"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "个人中心"
+			}
+		},
+		{
+			"path": "pages/order/list",
+			"style": {
+				"navigationBarTitleText": "订单列表"
+			}
+		},
+		{
+			"path": "pages/order/edit",
+			"style": {
+				"navigationBarTitleText": "修改订单"
+			}
+		},
+		{
+			"path": "pages/order/detail-finish",
+			"style": {
+				"navigationBarTitleText": "交付完成"
+			}
+		},
+		{
+			"path": "pages/order/detail-lock",
+			"style": {
+				"navigationBarTitleText": "锁车详情"
+			}
+		},
+		{
+			"path": "pages/order/detail",
+			"style": {
+				"navigationBarTitleText": "详情"
+			}
+		},
+		{
+			"path": "pages/order/detail1",
+			"style": {
+				"navigationBarTitleText": "详情"
+			}
+		},
+		{
+			"path": "pages/order/detail-coupon",
+			"style": {
+				"navigationBarTitleText": "秒杀订单详情"
+			}
+		},
+		{
+			"path": "pages/completeProfile/index",
+			"style": {
+				"navigationBarTitleText": "完善资料"
+			}
+		},
+		{
+			"path": "pages/testDrive/list",
+			"style": {
+				"navigationBarTitleText": "试驾预约"
+			}
+		},
+		{
+			"path": "pages/testDrive/testDrive",
+			"style": {
+				"navigationBarTitleText": "试驾预约"
+			}
+		},
+		{
+			"path": "pages/services/index",
+			"style": {
+				"navigationBarTitleText": "维修保养"
+			}
+		},
+		{
+			"path": "pages/services/list",
+			"style": {
+				"navigationBarTitleText": "维修保养记录"
+			}
+		},
+		{
+			"path": "pages/point/index",
+			"style": {
+				"navigationBarTitleText": "积分中心"
+			}
+		},
+		{
+			"path": "pages/point/detail",
+			"style": {
+				"navigationBarTitleText": "积分商品详情"
+			}
+		},
+		{
+			"path": "pages/point/myPoint",
+			"style": {
+				"navigationBarTitleText": "我的积分"
+			}
+		},
+		{
+			"path": "pages/point/pointRule",
+			"style": {
+				"navigationBarTitleText": "积分规则"
+			}
+		},
+		{
+			"path": "pages/point/exchange/index",
+			"style": {
+				"navigationBarTitleText": "兑换记录"
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/login/register",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		}
+	],
+	"tabBar": {
+		"selectedColor": "#5881bc",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "static/images/首页-灰色.png",
+				"selectedIconPath": "static/images/首页-蓝色.png"
+			},
+			{
+				"pagePath": "pages/store/index",
+				"text": "门店",
+				"iconPath": "static/images/门店-灰色.png",
+				"selectedIconPath": "static/images/门店-蓝色.png"
+			},
+			{
+				"pagePath": "pages/mine/index",
+				"text": "个人",
+				"iconPath": "static/images/个人中心-灰色.png",
+				"selectedIconPath": "static/images/个人中心-蓝色.png"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

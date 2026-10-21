@@ -1,0 +1,29 @@
+LANG=en_US.UTF-8
+LC_ALL=en_US.UTF-8
+
+8 0 * * * "/root/.acme.sh"/acme.sh --cron --home "/root/.acme.sh" > /dev/null
+
+
+# 0 */3 * * * cd /www/wwwroot/zxjc/api && php think order:cms > /dev/null 2>&1
+
+# 0 4 * * * cd /www/wwwroot/zxjc/api && php think log:clean > /dev/null 2>&1
+
+*/5 * * * * cd /www/wwwroot/zxjc/api && php think order:lock > /dev/null 2>&1
+
+0 1 * * * cd /www/wwwroot/zxjc/api && php think iplimit:clean > /dev/null 2>&1
+
+0 2 * * * cd /www/wwwroot/zxjc/api && php think refund:pay > /dev/null 2>&1
+
+* * * * * cd /www/wwwroot/zxjccs/api && /www/server/php/72/bin/php think export:excel > /dev/null 2>&1 
+
+* * * * * cd /www/wwwroot/zxjc/api && /www/server/php/72/bin/php think export:excel > /dev/null 2>&1 
+
+* * * * * cd /www/wwwroot/zxjccs/api && php think order:autocancel > /dev/null 2>&1
+* * * * * cd /www/wwwroot/zxjc/api && php think order:autocancel > /dev/null 2>&1
+
+# 0 3 * * * cd /www/wwwroot/zxjccs/api && php think log:clean > /dev/null 2>&118 16 * * *  /www/server/cron/3ab48c27ec99cb9787749c362afae517 >> /www/server/cron/3ab48c27ec99cb9787749c362afae517.log 2>&1
+0 0 */1 * *  /www/server/cron/eafb4ce5b2b84091d5402a9b5052c2ce >> /www/server/cron/eafb4ce5b2b84091d5402a9b5052c2ce.log 2>&1
+39 */2 * * *  flock -xn /www/server/cron/e8b60b1ef6c29a0cd7669ce7a142b940.lock -c /www/server/cron/e8b60b1ef6c29a0cd7669ce7a142b940  >> /www/server/cron/e8b60b1ef6c29a0cd7669ce7a142b940.log 2>&1
+19 1 * * *  /www/server/cron/c24c3103e707606bc74893d2e199961a >> /www/server/cron/c24c3103e707606bc74893d2e199961a.log 2>&1
+19 1 * * *  /www/server/cron/8beaade66db2521268768943cdf8d117 >> /www/server/cron/8beaade66db2521268768943cdf8d117.log 2>&1
+*/1 * * * *  flock -xn /www/server/cron/fc498f4132629ec828c1c38544853ae3.lock -c /www/server/cron/fc498f4132629ec828c1c38544853ae3  >> /www/server/cron/fc498f4132629ec828c1c38544853ae3.log 2>&1

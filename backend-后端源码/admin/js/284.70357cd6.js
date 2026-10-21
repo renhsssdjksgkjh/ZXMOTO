@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkstore_admin"]=self["webpackChunkstore_admin"]||[]).push([[284],{284:function(n,r,e){e.r(r),e.d(r,{default:function(){return i}});var t=e(6768);function u(n,r){return(0,t.uX)(),(0,t.CE)("div")}var a=e(1241);const s={},c=(0,a.A)(s,[["render",u]]);var i=c}}]);
+//# sourceMappingURL=284.70357cd6.js.map

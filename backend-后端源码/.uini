@@ -1,0 +1,1 @@
+open_basedir="F:\server\UPUPW_NP7.2_1910_64\UPUPW_NP7.2_64\vhosts\api\;F:\server\UPUPW_NP7.2_1910_64\UPUPW_NP7.2_64\Guard\;F:\server\UPUPW_NP7.2_1910_64\UPUPW_NP7.2_64\phpmyadmin\;F:\server\UPUPW_NP7.2_1910_64\UPUPW_NP7.2_64\temp\;C:\Windows\Temp\"
